@@ -1,6 +1,8 @@
 # sudhanva for Ruby
 
-This is a small Ruby client for the public [sudhanva.me API](https://sudhanva.me/openapi.json).
+This is a small Ruby client for the public sudhanva.me API.
+See the [Sudhanva API documentation](https://sudhanva.me/docs/) for the API guides
+or the [OpenAPI specification](https://sudhanva.me/openapi.json) for the request and response formats.
 It has no dependencies. Use it to get the published profile and article metadata, to read items in
 batches of a limited size, and to search the published site. You can also use it to create and poll
 temporary profile-insight jobs.
